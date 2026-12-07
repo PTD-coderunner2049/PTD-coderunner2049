@@ -27,4 +27,4 @@
 
 <p align="center">✨ Keep learning, keep building ✨</p>
 
-I'm still learning, and these projects are part of that process. Feedback and suggestions are welcome!
+I'm still learning, and these projects are part of that process. Feedback and suggestions are welcome! (I use Copilot to make this quick sumarize T.T)
